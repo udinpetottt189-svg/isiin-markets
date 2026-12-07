@@ -1,0 +1,9 @@
+{
+  "name": "isiin-markets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ISI token dashboard \u2014 Group 5 blockchain academic prototype",
+  "scripts": {
+    "check": "node --check public/app.js"
+  }
+}
